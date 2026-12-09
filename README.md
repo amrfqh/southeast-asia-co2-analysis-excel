@@ -90,9 +90,13 @@ Identified:
 Created four charts to communicate the findings:
 
 1. Annual CO₂ Emissions Trends (1990–2024)
+  <img width="2181" height="1617" alt="annual co2 emission" src="https://github.com/user-attachments/assets/06f981d9-4232-4b6a-a415-decf885625f8" />
 2. Cumulative CO₂ Emissions by Country
+   <img width="2195" height="1251" alt="cumulative co2 emission" src="https://github.com/user-attachments/assets/14317e64-43b5-4d56-9023-c4c7bbae04ab" />
 3. Largest Annual Increases and Decreases
+ <img width="1934" height="1274" alt="largest annual increase and decrease" src="https://github.com/user-attachments/assets/9c233e23-29b2-4938-81d7-8aa59df2181c" />
 4. Highest and Lowest Year-on-Year Percentage Changes
+<img width="2085" height="1375" alt="YoY(%)" src="https://github.com/user-attachments/assets/f0017109-ea7d-49a2-88e0-64756c71a5c9" />
 
 ## Key Findings
 
