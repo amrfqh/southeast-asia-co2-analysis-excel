@@ -9,6 +9,6 @@ An interactive data visualisation project analysing annual CO₂ emissions acros
 - Identification of emission patterns and trends
 
 **Files:**
-- [View Dashboard (PDF)](04_Power_BI/Southeast%20Asia%20CO2%20Emissions%20Analysis.pdf)
-- [Power BI Report (.pbix)](04_Power_BI/Southeast%20Asia%20CO2%20Emissions%20Analysis.pbix)
+- [View Dashboard (PDF)]([04_Power_BI/Southeast%20Asia%20CO2%20Emissions%20Analysis.pdf](https://github.com/amrfqh/southeast-asia-co2-analysis-excel/blob/main/04_Power_BI/Southeast%20Asia%20CO2%20Emissions%20Analysis.pdf))
+- [Power BI Report (.pbix)]([04_Power_BI/Southeast%20Asia%20CO2%20Emissions%20Analysis.pbix](https://github.com/amrfqh/southeast-asia-co2-analysis-excel/blob/main/04_Power_BI/Southeast%20Asia%20CO2%20Emissions%20Analysis.pbix))
 
