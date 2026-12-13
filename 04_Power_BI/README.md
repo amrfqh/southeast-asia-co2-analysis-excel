@@ -1,8 +1,5 @@
 # Power BI Dashboard
 
-This folder contains the Power BI report and PDF export.
-## Power BI Dashboard
-
 An interactive data visualisation project analysing annual CO₂ emissions across four Southeast Asian countries: Malaysia, Indonesia, Thailand and Singapore (1990–2024).
 
 **Dashboard highlights:**
