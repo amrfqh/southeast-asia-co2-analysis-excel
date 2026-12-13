@@ -133,7 +133,7 @@ These findings describe historical emissions patterns and do not establish the c
 - The study is descriptive and does not establish causal relationships.
 - Findings depend on the definitions, coverage, and revisions of the original dataset.
 
-## Tools and Technologies ##
+## Tools and Technologies 
 
 - **Microsoft Excel** — Data cleaning, data organisation, descriptive statistics, year-on-year calculations, trend analysis, and chart creation.
 - **Microsoft Power BI** — Dashboard development and interactive data visualisation.
