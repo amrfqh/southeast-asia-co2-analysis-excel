@@ -4,7 +4,7 @@
 
 This project examines annual carbon dioxide (CO₂) emissions in four Southeast Asian countries: Indonesia, Malaysia, Singapore, and Thailand, covering the period from 1990 to 2024.
 
-The analysis uses Microsoft Excel to clean and organise emissions data, calculate descriptive statistics, examine year-on-year changes, identify significant fluctuations, and visualise long-term emissions trends.
+The analysis uses Microsoft Excel and Microsoft Power BI to clean, organise, analyse, and visualise emissions data. Excel was used for data preparation, descriptive statistics, year-on-year calculations, and trend analysis, while Power BI was used to develop an interactive dashboard for exploring emissions patterns and comparing countries.
 
 The project aims to explore how emissions patterns differ across the selected countries and provide a comparative overview of their historical emissions.
 
@@ -98,6 +98,23 @@ Created four charts to communicate the findings:
 4. Highest and Lowest Year-on-Year Percentage Changes
 <img width="2085" height="1375" alt="YoY(%)" src="https://github.com/user-attachments/assets/f0017109-ea7d-49a2-88e0-64756c71a5c9" />
 
+## Power BI Dashboard
+
+An interactive Power BI dashboard was developed to complement the Excel analysis and provide a visual overview of CO₂ emissions across the four selected countries.
+
+**Dashboard highlights:**
+- Annual CO₂ emissions trends by country.
+- Comparison of emissions across the selected countries.
+- Year-on-year changes in emissions.
+- Visual exploration of historical emissions patterns.
+
+**Dashboard Files:**
+
+- [View Power BI Dashboard (PDF)](04_Power_BI/Southeast_Asia_CO2_Emissions_Dashboard.pdf)
+- [Download Power BI Report (.pbix)](04_Power_BI/Southeast_Asia_CO2_Emissions_Dashboard.pbix)
+
+The PDF version provides a static view of the dashboard, while the PBIX file contains the Power BI report.
+
 ## Key Findings
 
 - Indonesia recorded the highest annual CO₂ emissions among the four selected countries throughout the study period.
@@ -116,16 +133,17 @@ These findings describe historical emissions patterns and do not establish the c
 - The study is descriptive and does not establish causal relationships.
 - Findings depend on the definitions, coverage, and revisions of the original dataset.
 
-## Tools and Technologies
+## Tools and Technologies ##
 
-- Microsoft Excel — Data cleaning, statistical calculations, trend analysis, and visualisation.
-- GitHub — Project documentation, version control, and portfolio presentation.
-- CSV — Dataset storage and processing.
+- **Microsoft Excel** — Data cleaning, data organisation, descriptive statistics, year-on-year calculations, trend analysis, and chart creation.
+- **Microsoft Power BI** — Dashboard development and interactive data visualisation.
+- **CSV** — Dataset storage and processing.
+- **GitHub** — Project documentation, version control, and portfolio presentation.
 
 ## Repository Structure
 
 ```text
-southeast-asia-co2-analysis/
+southeast-asia-co2-analysis-excel/
 │
 ├── data/
 │   └── clean_co2_data.csv
@@ -139,6 +157,11 @@ southeast-asia-co2-analysis/
 │   ├── largest_annual_changes.png
 │   └── highest_lowest_yoy.png
 │
+├── 04_Power_BI/
+│   ├── README.md
+│   ├── Southeast_Asia_CO2_Emissions_Dashboard.pdf
+│   └── Southeast_Asia_CO2_Emissions_Dashboard.pbix
+│
 ├── DATA_SOURCE.md
 └── README.md
 ```
@@ -147,10 +170,12 @@ southeast-asia-co2-analysis/
 
 This project provides a comparative analysis of historical CO₂ emissions across Indonesia, Malaysia, Singapore, and Thailand from 1990 to 2024.
 
-Through data cleaning, descriptive statistics, year-on-year calculations, trend analysis, and visualisation, the project demonstrates the application of Microsoft Excel in exploring environmental datasets and identifying patterns in national emissions.
+Through data cleaning, descriptive statistics, year-on-year calculations, trend analysis, and data visualisation, the project demonstrates the application of Microsoft Excel and Power BI in exploring environmental datasets and identifying patterns in national emissions.
+
+The combination of spreadsheet-based analysis and interactive dashboard development provides complementary approaches to examining and communicating historical emissions trends.
 
 ---
 
 **Project Category:** Data Analysis | Environmental Data | Exploratory Data Analysis
 
-**Tools:** Microsoft Excel, GitHub
+**Tools:** Microsoft Excel, Microsoft Power BI, GitHub
